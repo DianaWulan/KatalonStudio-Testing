@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>mengisi form dengan lengkap</description>
+   <name>Input Form</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f8ba682b-298f-4ad3-b4b1-ce358c40a491</testCaseGuid>
+</TestCaseEntity>

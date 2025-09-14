@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Testcase ini bertujuan untuk memastikan bahwa user berhasil melakukan select data Dropdown dan List</description>
+   <name>test-3</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4bff81ae-31c0-4b76-9bfc-45a77b45edb9</testCaseGuid>
+</TestCaseEntity>

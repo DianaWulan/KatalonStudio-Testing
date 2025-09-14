@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>DDT_Login</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>cb9490ef-1493-4b14-acbf-4d867f0ec4f6</testSuiteGuid>
+   <testCaseLink>
+      <guid>db0a4410-d56b-442e-98c2-2944fda1c692</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Login - SwagLab/DDT_Login_Credentials</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>44fad5f7-3a78-4acd-8e2b-e185cae8a2cb</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Data_Login_Swaglabs</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>44fad5f7-3a78-4acd-8e2b-e185cae8a2cb</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>e1b2c883-94e4-4303-8029-4a7f97d6ffed</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>44fad5f7-3a78-4acd-8e2b-e185cae8a2cb</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>1ed13dbc-baa8-4f16-9944-6f03a64c5881</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>column_datepicker-1</name>
+   <tag></tag>
+   <elementGuidId>f06003db-ae63-46e4-804a-fbaf0a100244</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='post-body-1307673142697428135']/p</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#post-body-1307673142697428135 > p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Date Picker 1 (mm/dd/yyyy):&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>8dda35e8-3e60-4519-9284-ed0172154ae2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Date Picker 1 (mm/dd/yyyy): </value>
+      <webElementGuid>62787e82-2d91-4885-bc5c-7a4c01fa071e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;post-body-1307673142697428135&quot;)/p[1]</value>
+      <webElementGuid>7af72188-1d9e-44d7-8032-b5e67318f00c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='post-body-1307673142697428135']/p</value>
+      <webElementGuid>4c9688f4-412f-41f2-900f-2eb856f7af3b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sorted List:'])[1]/following::p[1]</value>
+      <webElementGuid>7dc45a05-670f-4eee-9f1d-a14c0b2039be</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Colors:'])[1]/following::p[1]</value>
+      <webElementGuid>0fa9c801-4180-4627-8bcd-1bca87cedf5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Date Picker 3: (Select a Date Range)'])[1]/preceding::p[2]</value>
+      <webElementGuid>ca074efe-55e3-4e09-9850-f699be4f66db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='to'])[1]/preceding::p[2]</value>
+      <webElementGuid>1e5f0a42-e95f-4c62-b2ff-f00f3d696a0e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Date Picker 1 (mm/dd/yyyy):']/parent::*</value>
+      <webElementGuid>8ae130b1-e8bd-4dae-aab0-9a1306c32a7d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div/div/div/div/div/div[2]/p</value>
+      <webElementGuid>1fa30382-67ce-4cc7-afb0-4345a917644d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Date Picker 1 (mm/dd/yyyy): ' or . = 'Date Picker 1 (mm/dd/yyyy): ')]</value>
+      <webElementGuid>ea00821e-cf3e-4caa-93d6-0c7917205433</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

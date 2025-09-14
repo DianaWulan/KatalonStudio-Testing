@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Testcase ini bertujuan untuk memastikan bahwa user dapat melakukan input tanggal</description>
+   <name>test-4</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>98c1fb56-5cd1-4084-bac9-c044d7cbe629</testCaseGuid>
+</TestCaseEntity>

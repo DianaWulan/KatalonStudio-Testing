@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Testcase ini bertujuan untuk memastikan bahwa user dapat melakukan input data pada form</description>
+   <name>test-1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ac702a4b-7b38-44e5-8f8f-3f273b946504</testCaseGuid>
+</TestCaseEntity>

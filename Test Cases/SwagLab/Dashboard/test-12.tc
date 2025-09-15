@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Testcase ini bertujuan untuk memastikan tampilan dashboard sesuai dengan design</description>
+   <name>test-12</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d4701510-3422-45fd-bb53-4c7aa3d4ba01</testCaseGuid>
+</TestCaseEntity>

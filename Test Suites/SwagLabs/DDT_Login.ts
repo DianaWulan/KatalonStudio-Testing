@@ -15,7 +15,7 @@
       <guid>db0a4410-d56b-442e-98c2-2944fda1c692</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Login - SwagLab/DDT_Login_Credentials</testCaseId>
+      <testCaseId>Test Cases/SwagLab/Login/DDT_Login_Credentials</testCaseId>
       <testDataLink>
          <combinationType>ONE</combinationType>
          <id>44fad5f7-3a78-4acd-8e2b-e185cae8a2cb</id>
